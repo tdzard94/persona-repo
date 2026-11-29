@@ -2,6 +2,11 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.7] - 2026-11-29
+
+### Fixed
+- The app showed outdated version numbers (Home `v1.0`, Profile `1.0 · 1.0`, About `2.1.0`, lock screen `v2.0.0`). All of them now show the installed package version
+
 ## [2.8.6] - 2026-11-29
 
 ### Added
