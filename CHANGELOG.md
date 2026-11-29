@@ -2,6 +2,20 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.6] - 2026-11-29
+
+### Added
+- Fake location now also hooks the iOS 17+ Swift location API (`CLLocationUpdate.liveUpdates`) and covers the legacy `didUpdateToLocation:fromLocation:` callback
+
+### Fixed
+- Roothide: Persona could not be installed from Sileo because its required Proxy and Helper packages were only published for rootless. Both are now published for roothide (arm64e) too
+- With fake location on, apps that only use the older location permission callback were never told that access had been granted
+- With fake location on, region enter/exit, region state and beacon events never reached the app
+- Spoofed locations now keep the original timestamp instead of always looking brand new
+
+### Changed
+- Visit events (`didVisit`) are not delivered while fake location is on: their coordinates cannot be changed and would reveal the real place
+
 ## [2.8.5] - 2026-11-25
 
 ### Added
