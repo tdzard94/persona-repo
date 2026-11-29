@@ -6,6 +6,12 @@ Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first
 
 ### Fixed
 - The app showed outdated version numbers (Home `v1.0`, Profile `1.0 · 1.0`, About `2.1.0`, lock screen `v2.0.0`). All of them now show the installed package version
+- Roothide: the app's own settings are now stored inside the jailbreak root (`jbroot("/var/mobile/Persona")`). The previous path (`/rootfs/var/...`) only works for jailbreak command-line tools, not for the app itself
+- Roothide: backup, restore, keychain and wipe now use the real path for the app's own file access and the `/rootfs` path only for jailbreak command-line tools
+- Editing a backup comment now stops if the backup folder cannot be opened, instead of running its delete commands in another folder
+
+### Changed
+- 2.8.7 was re-released: rootless 2.8.7-5 and roothide 2.8.7-6 replace 2.8.7-1. Rootless settings stay in `/var/mobile/Persona`
 
 ## [2.8.6] - 2026-11-29
 
