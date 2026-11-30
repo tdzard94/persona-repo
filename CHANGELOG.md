@@ -2,6 +2,41 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.8] - 2026-11-30
+
+### Added
+- App Targeting: choose Wipe, Backup or both for each selected app. Wipe is used by reset, clear app data, clear keychain and uninstall after reset; Backup by backup and Backup & Reset. Both are on by default, also with settings from older versions. Selected apps are spoofed either way
+- Backup & Reset now shows how many apps will be backed up and how many wiped, and does nothing if no app has Backup on or none has Wipe on
+
+### Fixed
+- Selective keychain backup saved no keychain items on iOS 15 but was still marked as captured. Backups made that way on iOS 15 contain no keychain data and need to be made again
+- Selective keychain backup now saves every column the device has. Optional columns that are missing or cannot be read are skipped; the important ones must be saved
+- Restoring a selective backup on an iOS version without some optional columns (for example iOS 16+ to iOS 15) now skips those columns instead of failing. Items from iOS 15 backups now get the empty `ggrp` value newer iOS versions use
+- Keychain restore could lose items, sometimes while reporting success. Full restore replaced the keychain database file while iOS could be using it, and selective restore could stop partway. Both now check the backup first, then write everything in one transaction: it is either all restored or nothing changes. Failed attempts are retried
+- If the keychain cannot be written, restore now stops before any app data is wiped. The keychain is restored first, then the wipe runs
+- Restore no longer starts copying files while a slow wipe (over 10 seconds) is still deleting them
+- Restore now supports `.shadowbackup` files and zips whose inner folder has another name. Every old `keychain.sql` format (full and selective) is supported. Old `keychain.json` backups are restored where iOS allows it, with a warning if it does not
+- Restoring `keychain.json` could delete an item that had just been restored, or another app's, if it had the same account and service in another access group (Helper)
+- An incomplete full keychain dump is now detected, both when backing up and when restoring
+- Restore no longer replaces the file iOS uses to identify an app's folder, or changes its owner
+- A restore that ended with a warning left its temporary folder behind, possibly with keychain data in it, and skipped the service restart
+- If the app cannot read the keychain database itself, selective backup now tries the jailbreak's `sqlite3`
+- Re-backup deleted the old backup before making the new one. The old backup is now kept until the new one succeeds, and is put back if it fails or the app closes midway
+- Backup or restore could hang at the keychain step after an earlier keychain action since the app was opened
+- Backing up many apps failed with "source folder is empty": the automatic name contained every app's name and became too long for a file name. It now lists the first apps and counts the rest (`A+B+27more_...`). Typed names that are too long are shortened, and apostrophes are replaced with `_`
+- Some apps' App Group data was not backed up, cleared or restored because iOS returned a wrong folder for it. Backup also created empty folders there. Persona now finds the real folder. Backups made before this version may be missing this data and need to be made again
+- Clearing an App Group no longer deletes the file iOS uses to identify its folder
+- Backups now keep symlinks. Before, links became copies of their targets, and broken links were lost
+- A backup could be listed with no apps, or fail to be renamed, if an app's own data contained a `metadata.json` file
+
+### Changed
+- Browser spoofing was rewritten for web views: they now get the identity's own user agent and screen size, and Override WebRTC replaces the IP addresses a page can read (main frame only) with the identity's
+- Override WebRTC now works only where browser spoofing is on, and needs the identity's public IP. **After updating, generate a new device or turn the proxy on again: until then Override WebRTC does nothing.** Block WebRTC is separate and does not need this
+- New default settings: browser spoofing covers Safari and the selected apps, and Override WebRTC is off (it was on). Settings you already saved are kept
+- The Helper is now part of the Persona package. Updating removes the separate PersonaHelper package automatically. The Helper is restarted on updates (before, the old version kept running) and stopped when Persona is removed
+- A backup now fails with an error if the keychain cannot be saved, instead of reporting success. Backup & Reset then stops before resetting anything
+- Restore now shows a warning when something was not fully restored, instead of only "Success": keychain not restored, backup without keychain items (iOS 15 selective backups from older versions), keychain keys that no longer match, or missing app data
+
 ## [2.8.7] - 2026-11-29
 
 ### Fixed

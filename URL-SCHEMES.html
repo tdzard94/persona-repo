@@ -379,12 +379,12 @@ footer .fmark span{color:var(--accent)}
 
     <div class="action-card" id="a-reset-data" data-search="reset-data reset dữ liệu app">
       <div class="action-top"><span class="action-url">persona://reset-data</span><span class="badge" data-en="8 params" data-vi="8 tham số">8 params</span></div>
-      <div class="action-desc" data-en="Reset data of the apps ticked in App Targeting, or of specific bundle IDs. Optionally applies a new device identity (hardware / firmware / region); omitted keys keep the current selection." data-vi="Reset dữ liệu các app đã tick trong App Targeting, hoặc các bundle ID chỉ định. Có thể kèm bộ nhận diện mới (hardware / firmware / region); key bỏ trống giữ nguyên giá trị đang chọn.">Reset data of the apps ticked in App Targeting, or of specific bundle IDs. Optionally applies a new device identity (hardware / firmware / region); omitted keys keep the current selection.</div>
+      <div class="action-desc" data-en="Reset data of the apps with Wipe on in App Targeting, or of specific bundle IDs. Optionally applies a new device identity (hardware / firmware / region); omitted keys keep the current selection." data-vi="Reset dữ liệu các app bật Xóa dữ liệu trong App Targeting, hoặc các bundle ID chỉ định. Có thể kèm bộ nhận diện mới (hardware / firmware / region); key bỏ trống giữ nguyên giá trị đang chọn.">Reset data of the apps with Wipe on in App Targeting, or of specific bundle IDs. Optionally applies a new device identity (hardware / firmware / region); omitted keys keep the current selection.</div>
       <details class="params" open>
         <summary><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg><span data-en="Parameters" data-vi="Tham số">Parameters</span></summary>
         <table class="ptable">
           <tr><th>Key</th><th>Type</th><th data-en="Description" data-vi="Mô tả">Description</th></tr>
-          <tr><td class="pk">bundleId</td><td><span class="pill list">list</span></td><td data-en="Bundle IDs to reset — repeat for multiple apps. Omit = use the ticked list in the app" data-vi="Bundle ID cần reset — lặp lại cho nhiều app. Bỏ trống = dùng danh sách đã tick trong app">Bundle IDs to reset — repeat for multiple apps. Omit = use the ticked list in the app</td></tr>
+          <tr><td class="pk">bundleId</td><td><span class="pill list">list</span></td><td data-en="Bundle IDs to reset — repeat for multiple apps. Omit = the ticked apps with Wipe on" data-vi="Bundle ID cần reset — lặp lại cho nhiều app. Bỏ trống = các app đã tick có bật Xóa dữ liệu">Bundle IDs to reset — repeat for multiple apps. Omit = the ticked apps with Wipe on</td></tr>
           <tr><td class="pk">hardware</td><td><span class="pill str">string</span></td><td data-en="Device model, e.g. iPhone 14 Pro or identifier iPhone15,2 (optional)" data-vi="Mô hình device, vd iPhone 14 Pro hoặc identifier iPhone15,2 (tùy chọn)">Device model, e.g. iPhone 14 Pro or identifier iPhone15,2 (optional)</td></tr>
           <tr><td class="pk">firmware</td><td><span class="pill str">string</span></td><td data-en="iOS version, e.g. 17.4.1 (optional)" data-vi="Phiên bản iOS, vd 17.4.1 (tùy chọn)">iOS version, e.g. 17.4.1 (optional)</td></tr>
           <tr><td class="pk">country</td><td><span class="pill str">string</span></td><td rowspan="5" style="vertical-align:middle;color:var(--t3)" data-en="Region set — applied only if at least one key is present. Defaults: United States / US / 37.09, -95.71 / America/New_York" data-vi="Region set — chỉ áp dụng nếu truyền ít nhất 1 key. Mặc định: United States / US / 37.09, -95.71 / America/New_York">Region set — applied only if at least one key is present. Defaults: United States / US / 37.09, -95.71 / America/New_York</td></tr>
@@ -420,7 +420,7 @@ footer .fmark span{color:var(--accent)}
           <tr><th>Key</th><th>Type</th><th data-en="Description" data-vi="Mô tả">Description</th></tr>
           <tr><td class="pk">name</td><td><span class="pill str">string</span></td><td data-en="Backup name (optional)" data-vi="Tên backup (tùy chọn)">Backup name (optional)</td></tr>
           <tr><td class="pk">comment</td><td><span class="pill str">string</span></td><td data-en="Backup comment (optional)" data-vi="Chú thích backup (tùy chọn)">Backup comment (optional)</td></tr>
-          <tr><td class="pk">bundleId</td><td><span class="pill list">list</span></td><td data-en="As in reset-data — repeat for multiple apps" data-vi="Như reset-data — lặp lại cho nhiều app">As in reset-data — repeat for multiple apps</td></tr>
+          <tr><td class="pk">bundleId</td><td><span class="pill list">list</span></td><td data-en="Back up and reset these apps — repeat for multiple apps. Omit = back up the ticked apps with Backup on, reset the ones with Wipe on" data-vi="Backup và reset các app này — lặp lại cho nhiều app. Bỏ trống = backup các app đã tick có bật Sao lưu, reset các app bật Xóa dữ liệu">Back up and reset these apps — repeat for multiple apps. Omit = back up the ticked apps with Backup on, reset the ones with Wipe on</td></tr>
           <tr><td class="pk">hardware / firmware / region…</td><td><span class="pill str">—</span></td><td data-en="Same parameter groups as reset-data" data-vi="Nhóm tham số như reset-data">Same parameter groups as reset-data</td></tr>
         </table>
       </details>
@@ -483,14 +483,14 @@ footer .fmark span{color:var(--accent)}
 
     <div class="action-card" id="a-backup" data-search="backup tạo backup rrs">
       <div class="action-top"><span class="action-url">persona://backup</span><span class="badge" data-en="3 params" data-vi="3 tham số">3 params</span></div>
-      <div class="action-desc" data-en="Create an RRS backup for the ticked apps (or the bundle IDs passed in)." data-vi="Tạo backup RRS cho các app đã tick (hoặc bundleId truyền vào).">Create an RRS backup for the ticked apps (or the bundle IDs passed in).</div>
+      <div class="action-desc" data-en="Create an RRS backup for the ticked apps with Backup on (or the bundle IDs passed in)." data-vi="Tạo backup RRS cho các app đã tick có bật Sao lưu (hoặc bundleId truyền vào).">Create an RRS backup for the ticked apps with Backup on (or the bundle IDs passed in).</div>
       <details class="params" open>
         <summary><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg><span data-en="Parameters" data-vi="Tham số">Parameters</span></summary>
         <table class="ptable">
           <tr><th>Key</th><th>Type</th><th data-en="Description" data-vi="Mô tả">Description</th></tr>
           <tr><td class="pk">name</td><td><span class="pill str">string</span></td><td data-en="Backup name (optional)" data-vi="Tên backup (tùy chọn)">Backup name (optional)</td></tr>
           <tr><td class="pk">comment</td><td><span class="pill str">string</span></td><td data-en="Comment (optional)" data-vi="Chú thích (tùy chọn)">Comment (optional)</td></tr>
-          <tr><td class="pk">bundleId</td><td><span class="pill list">list</span></td><td data-en="Repeat for multiple apps; omit = ticked list" data-vi="Lặp lại cho nhiều app; bỏ trống = danh sách đã tick">Repeat for multiple apps; omit = ticked list</td></tr>
+          <tr><td class="pk">bundleId</td><td><span class="pill list">list</span></td><td data-en="Repeat for multiple apps; omit = the ticked apps with Backup on" data-vi="Lặp lại cho nhiều app; bỏ trống = các app đã tick có bật Sao lưu">Repeat for multiple apps; omit = the ticked apps with Backup on</td></tr>
         </table>
       </details>
       <div class="ex-label" data-en="Examples" data-vi="Ví dụ">Examples</div>
@@ -589,7 +589,7 @@ footer .fmark span{color:var(--accent)}
 
     <div class="action-card" id="a-identity" data-search="identity cập nhật identity overrides targeting override system serial udid mac">
       <div class="action-top"><span class="action-url">persona://identity</span><span class="badge" data-en="20 params" data-vi="20 tham số">20 params</span></div>
-      <div class="action-desc" data-en="Update identity overrides and the app targeting list. Ticked apps = targeted apps (used by injection and backup/reset/wipe/clear alike)." data-vi="Cập nhật các identity override và danh sách app targeting. App đã tick = app bị target (dùng chung cho injection lẫn backup/reset/wipe/clear).">Update identity overrides and the app targeting list. Ticked apps = targeted apps (used by injection and backup/reset/wipe/clear alike).</div>
+      <div class="action-desc" data-en="Update identity overrides and the app targeting list. Ticked apps are injected. Reset and clear use the ones with Wipe on, backup the ones with Backup on. Both are on by default and are changed in the app only." data-vi="Cập nhật các identity override và danh sách app targeting. App đã tick sẽ được inject. Reset và clear dùng các app bật Xóa dữ liệu, backup dùng các app bật Sao lưu. Cả hai mặc định bật và chỉ đổi được trong app.">Update identity overrides and the app targeting list. Ticked apps are injected. Reset and clear use the ones with Wipe on, backup the ones with Backup on. Both are on by default and are changed in the app only.</div>
       <details class="params" open>
         <summary><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg><span data-en="Parameters" data-vi="Tham số">Parameters</span></summary>
         <table class="ptable">
