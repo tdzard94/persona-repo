@@ -500,6 +500,38 @@ Author: 0x17.dev
 Name: Persona
 Depiction: https://staging.0x17.dev/depictions/com.0x17.persona.rootless.html
 
+Package: com.82flex.trollvnc
+Version: 2.5
+Architecture: iphoneos-arm64
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 24356
+Depends: firmware (>= 14.0), preferenceloader
+Filename: ./com.82flex.trollvnc_2.5_iphoneos-arm64.deb
+Size: 6825794
+MD5sum: eaed8bc15ee49e7578aa1dc6fe698002
+SHA1: ae97b4eb6ef8cf28f49ae67f286a1952bdaf9977
+SHA256: af189deb9f8c8999903f3f174d3eee7030ed609002387667411bcb5cb9d4e0e2
+Section: Tweaks
+Description: TrollVNC is a VNC server for iOS devices, allowing remote access and control of the device’s screen.
+Author: 82Flex <82flex@gmail.com>
+Name: TrollVNC
+
+Package: com.82flex.trollvnc
+Version: 2.5
+Architecture: iphoneos-arm64e
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 24356
+Depends: firmware (>= 14.0), preferenceloader
+Filename: ./com.82flex.trollvnc_2.5_iphoneos-arm64e.deb
+Size: 6826984
+MD5sum: 1739d973add8f0f16db789e9121f4f1c
+SHA1: 855712fd3679591a56847af07deafb0f3d7becc4
+SHA256: ff68ea07f6532702476547bc2acf64253ca9da2a566fd95886e91add453139df
+Section: Tweaks
+Description: TrollVNC is a VNC server for iOS devices, allowing remote access and control of the device’s screen.
+Author: 82Flex <82flex@gmail.com>
+Name: TrollVNC
+
 Package: com.shadowtech.shadowflow.roothide
 Version: 2.0.1-13-1
 Architecture: iphoneos-arm64e
