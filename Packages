@@ -538,6 +538,44 @@ Description: TrollVNC is a VNC server for iOS devices, allowing remote access an
 Author: 82Flex <82flex@gmail.com>
 Name: TrollVNC
 
+Package: com.0x17.trollvnc
+Version: 2.6
+Architecture: iphoneos-arm64
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 24356
+Depends: firmware (>= 14.0), preferenceloader
+Conflicts: com.82flex.trollvnc
+Replaces: com.82flex.trollvnc
+Provides: com.82flex.trollvnc
+Filename: ./com.0x17.trollvnc_2.6_iphoneos-arm64.deb
+Size: 6831160
+MD5sum: 2a19d94e5acea2531214f21dfc423a1e
+SHA1: 8f2caa44ed08849015668d2748349cb5cbe94cc8
+SHA256: fed05f0801c876d1ab77deeceba2811abba8124196022aa5f683c31c5340069c
+Section: Tweaks
+Description: TrollVNC is a VNC server for iOS devices, allowing remote access and control of the device’s screen.
+Author: 82Flex <82flex@gmail.com>
+Name: TrollVNC
+
+Package: com.0x17.trollvnc
+Version: 2.6
+Architecture: iphoneos-arm64e
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 24356
+Depends: firmware (>= 14.0), preferenceloader
+Conflicts: com.82flex.trollvnc
+Replaces: com.82flex.trollvnc
+Provides: com.82flex.trollvnc
+Filename: ./com.0x17.trollvnc_2.6_iphoneos-arm64e.deb
+Size: 6830124
+MD5sum: daf92b7f255f540baa7ed6b2c7d7b22a
+SHA1: e5beb72b8b89e94fd2dc5b0c9a15c8030aadfd1b
+SHA256: e0d7d8906d89077b48b1cdcadfaae76cfe4ef14ba5e6f0b80257825937247d6f
+Section: Tweaks
+Description: TrollVNC is a VNC server for iOS devices, allowing remote access and control of the device’s screen.
+Author: 82Flex <82flex@gmail.com>
+Name: TrollVNC
+
 Package: com.shadowtech.shadowflow.roothide
 Version: 2.0.1-13-1
 Architecture: iphoneos-arm64e
