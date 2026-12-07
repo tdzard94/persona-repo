@@ -2,6 +2,23 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.10] - 2026-12-07
+
+### Added
+- App Targeting: a third option for each app, Uninstall (off by default). At the end of Reset Data and Backup & Reset, the apps with Uninstall on are uninstalled. It replaces the "Uninstall after reset" switch, whose setting is not carried over. Unticking an app turns its Uninstall off
+- Logs (Global Config): choose Everything, or only Reset Data, Backup and/or Restore. A chosen feature is logged in detail while it runs: the device and settings at the start, each step with its result and time, the wipe, keychain and shell commands, and the result at the end. Also with `persona://general?enableLogging=&logFeatures=`
+- Logs: a Log File row shows where the log is saved, and opens it in Filza, copies its path or shows it in the app. The log viewer shows what is being logged, opens large logs at their end, and also shares the older log file
+
+### Fixed
+- Reset Data no longer fails at "Clearing system cache" when a cache file is already gone or iOS does not let it be deleted (reported on roothide). Such files are skipped and logged
+- System services such as `timed`, `securityd`, `locationd` and `wifid` were never restarted after a restore, and the App Store services were not restarted after changing the UDID setting or logging out of the App Store. The app asked the shell to do it, which could not see them. They are now restarted
+- Restore cleared Safari's data twice at the same time, so some files were not deleted
+- The app started the Helper again at every launch, because its check whether the Helper was running always failed
+- The log no longer contains the account token and the API key
+
+### Changed
+- Logging is off by default for new installs: nothing is saved until it is turned on. Saved settings are kept
+
 ## [2.8.9] - 2026-12-07
 
 ### Added
