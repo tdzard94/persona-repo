@@ -2,6 +2,14 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.9] - 2026-12-07
+
+### Added
+- Open URL: an IDFA placeholder in the link (Global Config → URL) is replaced with the current identity's IDFA from data.json before the link opens. Formats, any case: `{idfa}`, `{{idfa}}`, `${idfa}`, `[idfa]`, `[[idfa]]`, `%idfa%`, `__idfa__`, also percent-encoded (`%7Bidfa%7D`, `%5Bidfa%5D`, `%25idfa%25`). If there is no valid IDFA, the link is not opened and an error is shown
+
+### Fixed
+- On iOS 15 and 16, Open URL showed "No link set" for a link with other placeholders such as `{ip}` or `%ip%`, because iOS could not read it. They are now sent encoded. On iOS 17+, a `%ip%` or `[ip]` placeholder made iOS encode the link's valid escapes a second time (`%20` became `%2520`); they are now kept
+
 ## [2.8.8] - 2026-11-30
 
 ### Added
