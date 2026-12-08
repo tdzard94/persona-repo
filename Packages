@@ -386,6 +386,24 @@ Tag: role::hacker
 Author: 0x17.dev
 Name: PersonaProxy
 
+Package: com.0x17.persona.proxy
+Version: 1.0.0-40
+Architecture: iphoneos-arm64
+Maintainer: 0x17.dev
+Installed-Size: 504
+Depends: firmware (>= 12.2) | org.swift.libswift (>= 5.0)
+Conflicts: com.shadowtech.shadowflow.proxy
+Filename: ./com.0x17.persona.proxy_1.0.0-40_iphoneos-arm64.deb
+Size: 94812
+MD5sum: a242e3c8b3630952e65b51fef09784e7
+SHA1: 59fd5f93f8cde275408640f3549f6b35c7203576
+SHA256: 5fbfa9891b733ad127117e34432b4da83d1910baf5f98e9563bf8b63db1618ff
+Section: Networking
+Description: Local SOCKS/HTTP proxy relay with authentication support (Persona)
+Tag: role::hacker
+Author: 0x17.dev
+Name: PersonaProxy
+
 Package: com.0x17.persona.roothide
 Version: 2.8.10-1
 Architecture: iphoneos-arm64e
@@ -535,6 +553,27 @@ Size: 2965472
 MD5sum: 062529f3637dac548d78d56120b13afa
 SHA1: d29c7b6bdbc3e46aa8b5abee9cf3161e01f1307f
 SHA256: 3831ea2b1444abb23b92cff3934ad51da66dd1d8e7ee1a53a5cc536b3ca7d3bc
+Section: Tweaks
+Description: Persona device identity spoofing tweak + companion app (identity, proxy, RRS, App Store account)
+Tag: role::hacker
+Author: 0x17.dev
+Name: Persona
+Depiction: https://staging.0x17.dev/depictions/com.0x17.persona.rootless.html
+
+Package: com.0x17.persona.rootless
+Version: 2.8.11-1
+Architecture: iphoneos-arm64
+Maintainer: 0x17.dev
+Installed-Size: 11316
+Depends: preferenceloader, firmware (>= 14.0), com.0x17.persona.proxy, zip, unzip, sqlite3
+Conflicts: com.0x17.persona.helper
+Replaces: com.0x17.persona.helper
+Provides: com.0x17.persona.helper
+Filename: ./com.0x17.persona.rootless_2.8.11-1_iphoneos-arm64.deb
+Size: 2981628
+MD5sum: 8325df88ea8df4c44532162ae3f4fc19
+SHA1: a8b891bec52852129fe443942e1f2756e95702f3
+SHA256: aa519a1482311c5448c7b64a38586fc6ffec2cff713f9e95d2682edba1648f9a
 Section: Tweaks
 Description: Persona device identity spoofing tweak + companion app (identity, proxy, RRS, App Store account)
 Tag: role::hacker
