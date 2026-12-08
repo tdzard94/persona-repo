@@ -2,6 +2,16 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.12] - 2026-12-08
+
+### Fixed
+- Reset Data and Backup & Reset no longer wipe the apps when the region of the IP address can't be found. The IP is now checked right after the proxy is changed, before anything is wiped (as in ShadowIOS). If the check fails, the reset stops, nothing is wiped and the message says why
+- Finding the IP address and its region no longer fails on proxies that replace secure (HTTPS) certificates ("The certificate for this server is invalid"). These lookups now use plain HTTP: the region lookup of Reset Data, the IP check after turning on a proxy, Verify IP and the IP saved in backups
+- When a reset finishes with errors, the message now lists each failed step with its reason. Before, it only named the steps
+
+### Changed
+- Reset Data order: close apps → change proxy → check IP → wipe app data → keychain → Safari → system cache → change device → override system → uninstall. The proxy used to be changed after the wipe
+
 ## [2.8.11] - 2026-12-08
 
 ### Fixed
