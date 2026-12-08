@@ -2,6 +2,16 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.11] - 2026-12-08
+
+### Fixed
+- With a proxy on, logging in, refreshing the session and changing the device could fail with "The certificate for this server is invalid". The app's own server now always bypasses the proxy, as it already did when the proxy was set without ShadowFlow. A proxy that is already on gets this after it is turned on again
+- Changing the device no longer gives the new identity a US region and timezone when the app can't find the region of the IP address. It tries twice, then the step fails with a clear message and the device is not changed
+- Changing the device tries again (up to 3 times) when the secure connection to the server fails, since the server never received the request
+
+### Changed
+- Logs: turning the proxy on or off is now logged (host, port, bypass list; never the password). The IP lookup service's key no longer appears in the log. When a secure connection fails, the log shows which certificates were presented
+
 ## [2.8.10] - 2026-12-07
 
 ### Added
