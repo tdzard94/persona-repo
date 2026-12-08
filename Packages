@@ -854,6 +854,28 @@ Depiction: https://shadowflow-repo.zios.tools/depictions/web/?p=com.shadowtech.s
 Name: ShadowFlow
 Sileodepiction: https://shadowflow-repo.zios.tools/depictions/native/com.shadowtech.shadowflow.roothide/depiction.json
 
+Package: com.shadowtech.shadowflow.roothide
+Version: 2.0.1-15-1
+Architecture: iphoneos-arm64e
+Maintainer: ShadowTech
+Installed-Size: 12724
+Depends: preferenceloader, firmware (>= 14.0), zip (>= 2.2), unzip (>= 6.0), ldid (>= 2.0), sqlite3, bash, com.0x17.persona.proxy
+Conflicts: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.shadowtech.shadowflow.rootless, com.shadowtech.shadowflow.rootful, com.shadowtech.shadowflow.proxy
+Replaces: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.shadowtech.shadowflow.rootless, com.shadowtech.shadowflow.rootful
+Provides: com.shadowtech.shadowflow
+Filename: ./com.shadowtech.shadowflow.roothide_2.0.1-15-1_iphoneos-arm64e.deb
+Size: 3168936
+MD5sum: 623f9e6ce4e8300bb48fdf0dfa18f2a5
+SHA1: 28610f67162594af0b49115c83c6516a0f66d22e
+SHA256: 71518192c87d277a2d1787f34a2b6cfef6d4298167e3fac7613b470a4684eaac
+Section: System
+Description: iOS Jailbreak Automation Toolchain - proxy management and app automation
+Tag: role::hacker
+Author: ShadowTech
+Depiction: https://shadowflow-repo.zios.tools/depictions/web/?p=com.shadowtech.shadowflow.roothide
+Name: ShadowFlow
+Sileodepiction: https://shadowflow-repo.zios.tools/depictions/native/com.shadowtech.shadowflow.roothide/depiction.json
+
 Package: com.shadowtech.shadowflow.rootless
 Version: 2.0.1-13-1
 Architecture: iphoneos-arm64
@@ -890,6 +912,28 @@ Size: 3029322
 MD5sum: 71d2ad6200eddedfbd91ac7d77cf9146
 SHA1: 294f36aaf464dcf1d1d3308233c0b200fb39ec32
 SHA256: 39d58a6c829fffd1366765ff01f18f0e771af366088230d80de7e2b00304af13
+Section: System
+Description: iOS Jailbreak Automation Toolchain - proxy management and app automation
+Tag: role::hacker
+Author: ShadowTech
+Depiction: https://shadowflow-repo.zios.tools/depictions/web/?p=com.shadowtech.shadowflow.rootless
+Name: ShadowFlow
+Sileodepiction: https://shadowflow-repo.zios.tools/depictions/native/com.shadowtech.shadowflow.rootless/depiction.json
+
+Package: com.shadowtech.shadowflow.rootless
+Version: 2.0.1-15-1
+Architecture: iphoneos-arm64
+Maintainer: ShadowTech
+Installed-Size: 12772
+Depends: preferenceloader, firmware (>= 14.0), zip (>= 2.2), unzip (>= 6.0), ldid (>= 2.0), sqlite3, bash, com.0x17.persona.proxy
+Conflicts: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.shadowtech.shadowflow.rootless, com.shadowtech.shadowflow.rootful, com.shadowtech.shadowflow.proxy
+Replaces: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.shadowtech.shadowflow.rootless, com.shadowtech.shadowflow.rootful
+Provides: com.shadowtech.shadowflow
+Filename: ./com.shadowtech.shadowflow.rootless_2.0.1-15-1_iphoneos-arm64.deb
+Size: 3177388
+MD5sum: ffdcdd87c6186a526638289cab2f00d9
+SHA1: 5c655064ab1ab6b92558391690e2aa9c0e8235ca
+SHA256: 5a40961f9dd34b391dd43039abbbf23b3bc93e3e039d8ce9b3d75341f7ff780e
 Section: System
 Description: iOS Jailbreak Automation Toolchain - proxy management and app automation
 Tag: role::hacker
