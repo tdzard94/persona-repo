@@ -2,6 +2,15 @@
 
 Published Sileo builds (`com.0x17.persona.rootless` / `.roothide`). Newest first.
 
+## [2.8.13] - 2026-12-11
+
+### Fixed
+- Changing the device could give an iPhone an iOS version it can't run, for example an iPhone 18 Pro with iOS 26.4, when the selected list had both newer and older iPhones. Each change now picks one iPhone from the list and only the iOS versions that iPhone runs
+- `persona://reset-data` and `backup-reset` follow the same rule for `hardware` and `firmware`. With only `firmware`, an iPhone that runs it is picked. A `hardware` that can't run the given `firmware` is refused with a message that says why, and the device is not changed. When that iPhone is in the selected list, the reset stops before anything is wiped
+
+### Changed
+- Quick Select: an iOS version can only be ticked when one of the selected iPhones runs it
+
 ## [2.8.12] - 2026-12-08
 
 ### Fixed
