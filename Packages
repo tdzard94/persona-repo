@@ -1102,10 +1102,10 @@ Conflicts: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.sh
 Replaces: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.shadowtech.shadowflow.rootless, com.shadowtech.shadowflow.rootful
 Provides: com.shadowtech.shadowflow
 Filename: ./com.shadowtech.shadowflow.roothide_2.0.1-17-1_iphoneos-arm64e.deb
-Size: 3243102
-MD5sum: 03a49bf56f5fe8150dbc5916f784a98a
-SHA1: 23c397d1bcbb2babfbd6da7cb8e47bad25f805dc
-SHA256: 82d647414bf2d86c4cffa265e60708c293fea2c582e81fdb171141793e79d821
+Size: 3243184
+MD5sum: fc01e3faac00c71478fcd9454f4cbda9
+SHA1: dec8ee919aa4bde74d33abe8e3a9fecd0e1fe318
+SHA256: e2310ed6ca524f4f2d611c184955c7484f61597cce43a8923a56305b3422ccfc
 Section: System
 Description: iOS Jailbreak Automation Toolchain - proxy management and app automation
 Tag: role::hacker
@@ -1212,10 +1212,10 @@ Conflicts: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.sh
 Replaces: com.shadowtech.shadowflow, com.shadowtech.shadowflow.roothide, com.shadowtech.shadowflow.rootless, com.shadowtech.shadowflow.rootful
 Provides: com.shadowtech.shadowflow
 Filename: ./com.shadowtech.shadowflow.rootless_2.0.1-17-1_iphoneos-arm64.deb
-Size: 3253898
-MD5sum: 099f2b819505a8f10f67bd727e7678f8
-SHA1: a613e616500830e1fdfb4e645496645ee59caa3a
-SHA256: 3a012707d9286fc72121464ef23ce4612e16eb77efc646cc420aee12d1d2230d
+Size: 3253782
+MD5sum: 5a5e2b8d5de3552fe37b40f4bd4205d6
+SHA1: ffeb598e3755692e79c2353f949821fe2cbe593d
+SHA256: 3951f600f782934a46ecb3c55751ee5849297834bf7e5686bfcc9f46fc3bb97a
 Section: System
 Description: iOS Jailbreak Automation Toolchain - proxy management and app automation
 Tag: role::hacker
